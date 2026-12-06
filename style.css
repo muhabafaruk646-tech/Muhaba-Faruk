@@ -254,9 +254,6 @@ section {
     object-fit: cover;
     object-position: center top;
     border-radius: 50%;
-    background: var(--cream-dark);
-    box-shadow: 20px 20px 0 var(--cream-dark);
-    transition: 0.4s ease;
 }
 
 .hero-photo:hover {
