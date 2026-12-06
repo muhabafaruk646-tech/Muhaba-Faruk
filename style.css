@@ -673,6 +673,7 @@ section {
     background: var(--black);
     color: var(--white);
     padding: 35px 0;
+    text-align:center;
 }
 
 .footer-content {
