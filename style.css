@@ -3,6 +3,42 @@
    1. GLOBAL SETTINGS
 ================================= */
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap");
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid black;
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+}
+
+
+
+
+
+
+
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
