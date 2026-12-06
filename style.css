@@ -1108,6 +1108,28 @@ img {
     display: block !important;
   }
 }
+   @media (max-width: 768px) {
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .skill-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 14px;
+  }
+  .skill-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    font-size: 16px;
+  }
+  .skill-card h3 { font-size: 15px; margin: 0; }
+  .skill-card p { font-size: 11px; margin: 2px 0 0; color: #333; }
+}
 
 
 
