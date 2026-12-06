@@ -12,6 +12,15 @@
   cursor: pointer;
 }
 
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid black;
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
 @media (max-width: 800px) {
   .menu-toggle {
     display: block;
@@ -32,12 +41,6 @@
     display: flex;
   }
 }
-
-
-
-
-
-
 
 .projects-grid {
   display: grid;
@@ -225,83 +228,6 @@ button {
     padding: 110px 0;
 }
 
-/* =================================
-   2. NAVIGATION
-================================= */
-
-.site-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(255, 254, 250, 0.96);
-    border-bottom: 1px solid var(--border);
-}
-
-.navbar {
-    min-height: 78px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.logo {
-    font-family: "Playfair Display", serif;
-    font-size: 31px;
-    font-weight: 700;
-    letter-spacing: -2px;
-}
-
-.logo span {
-    color: var(--orange);
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-    list-style: none;
-}
-
-.nav-link {
-    color: var(--muted);
-    font-size: 12px;
-    font-weight: 600;
-    transition: color 0.3s;
-}
-
-.nav-link:hover,
-.nav-link.active {
-    color: var(--orange);
-}
-
-.nav-contact {
-    background: var(--charcoal);
-    color: white;
-    padding: 12px 18px;
-    font-size: 12px;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.nav-contact:hover {
-    background: var(--orange);
-}
-
-.menu-toggle {
-    display: none;
-    background: transparent;
-    border: none;
-    padding: 8px;
-}
-
-.menu-toggle span {
-    display: block;
-    width: 25px;
-    height: 2px;
-    background: var(--charcoal);
-    margin: 5px 0;
-    transition: 0.3s;
-}
 
 /* =================================
    3. HERO SECTION
