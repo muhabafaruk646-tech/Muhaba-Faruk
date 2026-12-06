@@ -35,6 +35,38 @@
     width: 100%;
     background: white;
     padding: 20px;
+  }.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid black;
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid black;
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px;
   }
 
   .nav-links.open {
