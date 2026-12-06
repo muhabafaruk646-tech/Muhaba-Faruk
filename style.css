@@ -1074,6 +1074,46 @@ button {
 /* =================================
    13. RESPONSIVE DESIGN
 ================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 800px) {
+  .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .hero-layout,
+  .about-layout,
+  .goals-layout,
+  .contact-layout {
+    display: block !important;
+  }
+
+  .contact-form {
+    width: 100% !important;
+    margin-top: 30px;
+  }
+
+  #projects [class*="grid"],
+  #projects [class*="list"],
+  #projects [class*="cards"] {
+    display: block !important;
+  }
+}
 
 
 
