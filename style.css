@@ -934,3 +934,12 @@ section {
         letter-spacing: 3px;
     }
 }
+@media (max-width: 650px) {
+    section {
+        padding: 75px 0;
+    }
+
+    .contact-section {
+        background: var(--c-green);
+    }
+}
